@@ -1,0 +1,1087 @@
+<!DOCTYPE html>
+<html lang="es" class="h-full scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EstrategIA Content — Estrategia + IA + Contenido = Resultados</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        magenta: '#ea2690',
+                        azumarino: '#012252',
+                        textonegro: '#1a1a1a',
+                        fondorosa: '#fef7fb'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #fef7fb;
+            color: #1a1a1a;
+        }
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #fef7fb;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #ea2690;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #012252;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(15px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-in {
+            animation: fadeIn 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+        .section-divider {
+            position: relative;
+        }
+        .section-divider::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 5%;
+            right: 5%;
+            height: 1px;
+            background-color: #e8e4e0;
+        }
+    </style>
+</head>
+<body class="font-sans h-full flex flex-col antialiased selection:bg-magenta selection:text-white">
+
+    <!-- HOME SECTION - PRIMERA PANTALLA -->
+    <section id="home" class="min-h-screen flex flex-col items-center justify-start px-5 sm:px-8 pt-8 sm:pt-12 md:pt-16 lg:pt-20 pb-16 md:pb-28 bg-fondorosa">
+        <div class="max-w-5xl mx-auto text-center px-4">
+            <!-- Logo + Título + Subtítulo + Frase -->
+            <div class="space-y-2 sm:space-y-3">
+            
+            
+
+                <!-- Logo -->
+                <div class="flex justify-center">
+                <img src="data:image/png;base64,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" alt="Julianyz García" class="h-6 sm:h-8 md:h-10 lg:h-12 w-auto opacity-90" />
+            </div>
+                        <!-- Título -->
+            <h1 class="text-[1.75rem] xs:text-3xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl font-extrabold tracking-tight leading-[1.05] break-words">
+                <span class="text-azumarino">Estrateg</span><span class="text-magenta">IA</span><span class="text-azumarino"> Content</span>
+            </h1>
+            
+            <!-- Subtítulo -->
+            <p class="text-xs sm:text-sm md:text-base lg:text-lg xl:text-xl font-medium text-azumarino/90 tracking-widest uppercase px-2 sm:px-4">
+                Estrategia + IA + Contenido = Resultados
+            </p>
+            
+            <!-- Frase -->
+            <p class="text-base sm:text-lg md:text-2xl lg:text-3xl xl:text-4xl font-bold text-azumarino italic leading-relaxed max-w-3xl mx-auto px-2 sm:px-4">
+                "O consigues tus propias clientas o te tocará agendar las de alguien más."
+            </p>
+            </div>
+            
+            <!-- Tarjetas -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5 max-w-4xl mx-auto mt-10">
+                
+                <a onclick="navigateTo('educar')" href="javascript:void(0)" class="group p-6 md:p-8 bg-white rounded-2xl border-2 border-magenta/20 hover:border-magenta shadow-sm hover:shadow-xl transition-all duration-300 text-left block">
+                    <div class="text-4xl mb-3 text-magenta"><i class="fa-solid fa-book-open"></i></div>
+                    <h3 class="text-xl font-extrabold text-azumarino group-hover:text-magenta transition-colors">Educar</h3>
+                    <p class="text-sm text-textonegro/80 mt-1">Genera confianza y posicionamiento explicando lo que nadie más explica.</p>
+                    <span class="inline-block mt-4 text-magenta font-bold text-sm group-hover:translate-x-2 transition-transform">Explorar →</span>
+                </a>
+                
+                <a onclick="navigateTo('solucion')" href="javascript:void(0)" class="group p-6 md:p-8 bg-white rounded-2xl border-2 border-magenta/20 hover:border-magenta shadow-sm hover:shadow-xl transition-all duration-300 text-left block">
+                    <div class="text-4xl mb-3 text-magenta"><i class="fa-solid fa-lightbulb"></i></div>
+                    <h3 class="text-xl font-extrabold text-azumarino group-hover:text-magenta transition-colors">Solución</h3>
+                    <p class="text-sm text-textonegro/80 mt-1">Demuestra que tienes la respuesta a los problemas de tus clientes.</p>
+                    <span class="inline-block mt-4 text-magenta font-bold text-sm group-hover:translate-x-2 transition-transform">Explorar →</span>
+                </a>
+                
+                <a onclick="navigateTo('producto')" href="javascript:void(0)" class="group p-6 md:p-8 bg-white rounded-2xl border-2 border-magenta/20 hover:border-magenta shadow-sm hover:shadow-xl transition-all duration-300 text-left block">
+                    <div class="text-4xl mb-3 text-magenta"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                    <h3 class="text-xl font-extrabold text-azumarino group-hover:text-magenta transition-colors">Producto</h3>
+                    <p class="text-sm text-textonegro/80 mt-1">Antes y después, casos de éxito y transformaciones que venden.</p>
+                    <span class="inline-block mt-4 text-magenta font-bold text-sm group-hover:translate-x-2 transition-transform">Explorar →</span>
+                </a>
+                
+                <a onclick="navigateTo('mentalidad')" href="javascript:void(0)" class="group p-6 md:p-8 bg-white rounded-2xl border-2 border-magenta/20 hover:border-magenta shadow-sm hover:shadow-xl transition-all duration-300 text-left block">
+                    <div class="text-4xl mb-3 text-magenta"><i class="fa-solid fa-brain"></i></div>
+                    <h3 class="text-xl font-extrabold text-azumarino group-hover:text-magenta transition-colors">Mentalidad</h3>
+                    <p class="text-sm text-textonegro/80 mt-1">Rompe creencias limitantes y posiciona tu valor real.</p>
+                    <span class="inline-block mt-4 text-magenta font-bold text-sm group-hover:translate-x-2 transition-transform">Explorar →</span>
+                </a>
+                
+            </div>
+
+            <!-- SECCIÓN PREMIUM -->
+            <div class="mt-12 max-w-3xl mx-auto">
+                <div class="text-center mb-6">
+                    <h2 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-azumarino leading-tight">
+                        <i class="fa-solid fa-star text-magenta"></i> Desbloquea el Contenido <span class="text-magenta">Premium</span>
+                    </h2>
+                    <p class="text-sm sm:text-base text-textonegro/80 mt-2 font-medium">
+                        Accede a 80 ideas estratégicas completas + prompt avanzado
+                    </p>
+                </div>
+                <div class="bg-white border-2 border-magenta/30 rounded-2xl p-6 sm:p-8 shadow-xl relative overflow-hidden">
+                    <div class="absolute top-0 right-0 bg-magenta text-white text-[10px] font-extrabold uppercase tracking-widest px-3 py-1 rounded-bl-xl">
+                        Mejor Valor
+                    </div>
+                    <ul class="space-y-3 text-left mb-6">
+                        <li class="flex items-start gap-3 text-sm sm:text-base text-textonegro">
+                            <i class="fa-solid fa-circle-check text-magenta mt-1 shrink-0"></i>
+                            <span><strong>80 ideas</strong> de contenido estratégicas (vs solo 20)</span>
+                        </li>
+                        <li class="flex items-start gap-3 text-sm sm:text-base text-textonegro">
+                            <i class="fa-solid fa-circle-check text-magenta mt-1 shrink-0"></i>
+                            <span><strong>Prompt avanzado</strong> que genera 4 ideas por cada idea base</span>
+                        </li>
+                        <li class="flex items-start gap-3 text-sm sm:text-base text-textonegro">
+                            <i class="fa-solid fa-circle-check text-magenta mt-1 shrink-0"></i>
+                            <span>Contenido <strong>100% adaptado</strong> a tu nicho de belleza</span>
+                        </li>
+                        <li class="flex items-start gap-3 text-sm sm:text-base text-textonegro">
+                            <i class="fa-solid fa-circle-check text-magenta mt-1 shrink-0"></i>
+                            <span><strong>15 € de pago único</strong>, acceso permanente</span>
+                        </li>
+                    </ul>
+                    <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-4 border-t border-magenta/15">
+                        <div class="text-center sm:text-left">
+                            <div class="text-4xl sm:text-5xl font-extrabold text-azumarino">
+                                15 <span class="text-magenta">€</span>
+                            </div>
+                            <div class="text-[11px] uppercase tracking-widest text-textonegro/60 font-bold">Pago único</div>
+                        </div>
+                        <button onclick="openPremiumModal()" class="w-full sm:w-auto px-8 py-4 bg-magenta hover:bg-azumarino text-white font-extrabold rounded-full shadow-lg hover:shadow-xl transition-all duration-300 text-sm uppercase tracking-wider">
+                            🔥 Hacerse Premium
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Botón Guía Rápida -->
+            <div class="mt-10 mb-8">
+                <button onclick="openHowToModal()" class="px-8 py-4 bg-magenta hover:bg-magenta/80 text-white font-bold rounded-full shadow-lg hover:shadow-xl transition-all duration-300 text-sm uppercase tracking-wider">
+                    <i class="fa-regular fa-circle-question mr-2"></i> Guía Rápida
+                </button>
+            </div>
+            
+        </div>
+    </section>
+
+    <main class="flex-grow w-full">
+        
+        <!-- SECTION 1: EDUCAR -->
+        <section id="educar" class="py-16 bg-fondorosa hidden min-h-screen">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="mb-10 flex flex-col md:flex-row md:items-end justify-between gap-4">
+                    <div>
+                        <button onclick="navigateTo('home')" class="mb-6 px-4 py-2 bg-white border border-magenta/20 hover:border-magenta text-azumarino font-bold rounded-lg shadow-sm transition-all text-sm flex items-center gap-2">
+                            <i class="fa-solid fa-arrow-left"></i> Volver al Inicio
+                        </button>
+                        <div class="flex items-center gap-2 text-magenta font-bold text-xs uppercase tracking-widest mb-1">
+                            <span class="w-2.5 h-2.5 rounded-full bg-magenta"></span> Pilar Estratégico 1
+                        </div>
+                        <h2 class="text-2xl md:text-3xl font-extrabold text-azumarino flex items-center gap-2">
+                            <i class="fa-solid fa-book-open text-magenta"></i> Contenido para Educar a tu Cliente
+                        </h2>
+                        <p class="text-base text-textonegro mt-1 max-w-2xl">
+                            Genera confianza y posicionamiento explicando lo que nadie más explica.
+                        </p>
+                    </div>
+                    <div class="shrink-0">
+                        <span class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-magenta/10 text-magenta text-xs font-extrabold border border-magenta/20">
+                            20 Ideas Estratégicas
+                        </span>
+                    </div>
+                </div>
+                <div id="grid-educar" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- Dynamic injection via JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 2: SOLUCIÓN -->
+        <section id="solucion" class="py-16 bg-white hidden min-h-screen">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="mb-10 flex flex-col md:flex-row md:items-end justify-between gap-4">
+                    <div>
+                        <button onclick="navigateTo('home')" class="mb-6 px-4 py-2 bg-fondorosa border border-magenta/20 hover:border-magenta text-azumarino font-bold rounded-lg shadow-sm transition-all text-sm flex items-center gap-2">
+                            <i class="fa-solid fa-arrow-left"></i> Volver al Inicio
+                        </button>
+                        <div class="flex items-center gap-2 text-magenta font-bold text-xs uppercase tracking-widest mb-1">
+                            <span class="w-2.5 h-2.5 rounded-full bg-magenta"></span> Pilar Estratégico 2
+                        </div>
+                        <h2 class="text-2xl md:text-3xl font-extrabold text-azumarino flex items-center gap-2">
+                            <i class="fa-solid fa-lightbulb text-magenta"></i> Contenido para Mostrar Soluciones
+                        </h2>
+                        <p class="text-base text-textonegro mt-1 max-w-2xl">
+                            Demuestra que tienes la respuesta a los problemas de tus clientes.
+                        </p>
+                    </div>
+                    <div class="shrink-0">
+                        <span class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-magenta/10 text-magenta text-xs font-extrabold border border-magenta/20">
+                            20 Ideas Estratégicas
+                        </span>
+                    </div>
+                </div>
+                <div id="grid-solucion" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- Dynamic injection via JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 3: PRODUCTO -->
+        <section id="producto" class="py-16 bg-fondorosa hidden min-h-screen">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="mb-10 flex flex-col md:flex-row md:items-end justify-between gap-4">
+                    <div>
+                        <button onclick="navigateTo('home')" class="mb-6 px-4 py-2 bg-white border border-magenta/20 hover:border-magenta text-azumarino font-bold rounded-lg shadow-sm transition-all text-sm flex items-center gap-2">
+                            <i class="fa-solid fa-arrow-left"></i> Volver al Inicio
+                        </button>
+                        <div class="flex items-center gap-2 text-magenta font-bold text-xs uppercase tracking-widest mb-1">
+                            <span class="w-2.5 h-2.5 rounded-full bg-magenta"></span> Pilar Estratégico 3
+                        </div>
+                        <h2 class="text-2xl md:text-3xl font-extrabold text-azumarino flex items-center gap-2">
+                            <i class="fa-solid fa-wand-magic-sparkles text-magenta"></i> Contenido para Vender con Resultados
+                        </h2>
+                        <p class="text-base text-textonegro mt-1 max-w-2xl">
+                            Antes y después, casos de éxito y transformaciones que venden.
+                        </p>
+                    </div>
+                    <div class="shrink-0">
+                        <span class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-magenta/10 text-magenta text-xs font-extrabold border border-magenta/20">
+                            18 Ideas Estratégicas
+                        </span>
+                    </div>
+                </div>
+                <div id="grid-producto" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- Dynamic injection via JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 4: MENTALIDAD -->
+        <section id="mentalidad" class="py-16 bg-white hidden min-h-screen">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="mb-10 flex flex-col md:flex-row md:items-end justify-between gap-4">
+                    <div>
+                        <button onclick="navigateTo('home')" class="mb-6 px-4 py-2 bg-fondorosa border border-magenta/20 hover:border-magenta text-azumarino font-bold rounded-lg shadow-sm transition-all text-sm flex items-center gap-2">
+                            <i class="fa-solid fa-arrow-left"></i> Volver al Inicio
+                        </button>
+                        <div class="flex items-center gap-2 text-magenta font-bold text-xs uppercase tracking-widest mb-1">
+                            <span class="w-2.5 h-2.5 rounded-full bg-magenta"></span> Pilar Estratégico 4
+                        </div>
+                        <h2 class="text-2xl md:text-3xl font-extrabold text-azumarino flex items-center gap-2">
+                            <i class="fa-solid fa-brain text-magenta"></i> Contenido para Cambiar Mentalidades
+                        </h2>
+                        <p class="text-base text-textonegro mt-1 max-w-2xl">
+                            Rompe creencias limitantes y posiciona tu valor real.
+                        </p>
+                    </div>
+                    <div class="shrink-0">
+                        <span class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-magenta/10 text-magenta text-xs font-extrabold border border-magenta/20">
+                            22 Ideas Estratégicas
+                        </span>
+                    </div>
+                </div>
+                <div id="grid-mentalidad" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- Dynamic injection via JS -->
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <div id="adapter-modal" class="fixed inset-0 bg-azumarino/60 backdrop-blur-sm z-50 flex justify-end opacity-0 pointer-events-none transition-all duration-300">
+        <!-- Drawer Container -->
+        <div class="bg-fondorosa w-full max-w-2xl h-full shadow-2xl flex flex-col translate-x-full transition-transform duration-300 overflow-hidden border-l border-fondorosa">
+            
+            <!-- Modal Header -->
+            <div class="bg-white border-b border-magenta/10 p-6 flex justify-between items-center shrink-0">
+                <div class="flex items-center gap-2.5">
+                    <div class="w-8 h-8 rounded-lg bg-magenta flex items-center justify-center text-white">
+                        <i class="fa-solid fa-gears text-sm"></i>
+                    </div>
+                    <h3 class="text-lg font-extrabold text-azumarino">Generador de Prompts Estratégicos</h3>
+                </div>
+                <button onclick="closeAdapter()" class="w-9 h-9 rounded-full border border-magenta/20 text-azumarino hover:bg-magenta hover:text-white hover:border-magenta flex items-center justify-center transition-all">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <!-- Scrollable Content -->
+            <div class="flex-grow overflow-y-auto p-6 space-y-8">
+                
+                <!-- Sección 1: Idea Base -->
+                <div class="space-y-3">
+                    <h4 class="text-xs font-bold uppercase tracking-wider text-magenta flex items-center gap-2 border-b border-magenta/10 pb-2">
+                        <i class="fa-solid fa-lightbulb"></i> 1. Idea Seleccionada
+                    </h4>
+                    <div class="bg-white border border-magenta/10 rounded-xl p-5 shadow-sm">
+                        <div class="flex items-center justify-between mb-3">
+                            <span id="modal-idea-id" class="text-xs font-extrabold text-magenta bg-magenta/10 px-2 py-1 rounded">IDEA</span>
+                            <span id="modal-idea-badge" class="text-[10px] font-bold uppercase tracking-wider px-2 py-1 rounded">PILAR</span>
+                        </div>
+                        <h5 id="modal-idea-titulo" class="text-base font-extrabold text-azumarino mb-2">Título de la Idea</h5>
+                        <p id="modal-idea-contenido" class="text-textonegro leading-relaxed text-sm">Cargando contenido...</p>
+                    </div>
+                </div>
+
+                <!-- Sección 2: Parámetros del Prompt -->
+                <div class="space-y-3">
+                    <h4 class="text-xs font-bold uppercase tracking-wider text-magenta flex items-center gap-2 border-b border-magenta/10 pb-2">
+                        <i class="fa-solid fa-sliders"></i> 2. Configurar Parámetros de Adaptación
+                    </h4>
+                    
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-5 bg-white border border-magenta/10 rounded-xl p-5 shadow-sm">
+                        <!-- Nuevo Nicho -->
+                        <div>
+                            <label class="block text-xs font-bold text-azumarino uppercase tracking-wider mb-2">Nuevo Nicho de Belleza</label>
+                            <div class="relative">
+                                <select id="wizard-especialidad" onchange="handleNicheChange()" class="w-full bg-fondorosa border border-magenta/20 rounded-xl px-4 py-3 text-textonegro text-sm focus:outline-none focus:border-magenta font-medium appearance-none cursor-pointer">
+                                    <option value="Cejas">Cejas</option>
+                                    <option value="Pestañas">Pestañas</option>
+                                    <option value="Uñas">Uñas</option>
+                                    <option value="Depilación">Depilación</option>
+                                    <option value="Micropigmentación">Micropigmentación</option>
+                                    <option value="Maquillaje">Maquillaje</option>
+                                    <option value="Spa">Spa</option>
+                                    <option value="Facial">Facial</option>
+                                    <option value="Barbería">Barbería</option>
+                                    <option value="Peluquería">Peluquería</option>
+                                    <option value="Clínica Estética">Clínica Estética</option>
+                                    <option value="Otro">Otro (Escribir abajo)</option>
+                                </select>
+                                <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-4 text-azumarino">
+                                    <i class="fa-solid fa-chevron-down text-xs"></i>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Formato Deseado -->
+                        <div>
+                            <label class="block text-xs font-bold text-azumarino uppercase tracking-wider mb-2">Formato Deseado</label>
+                            <div class="relative">
+                                <select id="wizard-formato" onchange="updatePromptOutput()" class="w-full bg-fondorosa border border-magenta/20 rounded-xl px-4 py-3 text-textonegro text-sm focus:outline-none focus:border-magenta font-medium appearance-none cursor-pointer">
+                                    <option value="B-roll">B-roll</option>
+                                    <option value="Reels">Reels</option>
+                                    <option value="Carrusel">Carrusel</option>
+                                </select>
+                                <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-4 text-azumarino">
+                                    <i class="fa-solid fa-chevron-down text-xs"></i>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Nicho Personalizado (Oculto por defecto) -->
+                        <div id="custom-niche-wrapper" class="hidden sm:col-span-2">
+                            <label class="block text-xs font-bold text-azumarino uppercase tracking-wider mb-2">Escribe tu nicho personalizado</label>
+                            <input type="text" id="wizard-especialidad-custom" oninput="updatePromptOutput()" placeholder="Ej. Medicina Estética, Masoterapia, etc." class="w-full px-4 py-3 bg-fondorosa border border-magenta/20 rounded-xl text-textonegro text-sm focus:outline-none focus:border-magenta font-medium">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sección 3: Prompt Generado -->
+                <div class="space-y-3">
+                    <h4 class="text-xs font-bold uppercase tracking-wider text-magenta flex items-center gap-2 border-b border-magenta/10 pb-2">
+                        <i class="fa-solid fa-square-poll-horizontal"></i> 3. Instrucción Completa Generada
+                    </h4>
+                    <p class="text-xs text-textonegro font-medium">
+                        Copia la instrucción estructurada de abajo y pégala directamente en tu inteligencia artificial favorita (ChatGPT, Claude, Gemini, etc.).
+                    </p>
+                    
+                    <div class="relative">
+                        <textarea id="generated-prompt-area" readonly class="w-full h-80 p-5 rounded-xl text-xs font-mono bg-white text-textonegro border border-magenta/20 shadow-inner focus:outline-none focus:ring-2 focus:ring-magenta/20 resize-y leading-relaxed"></textarea>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Botones de Acción (Footer del Drawer) -->
+            <div class="p-6 bg-white border-t border-magenta/10 shrink-0 flex gap-3">
+                <button onclick="closeAdapter()" class="px-5 py-3.5 bg-fondorosa border border-magenta/20 text-azumarino font-bold rounded-xl text-sm transition-all hover:bg-magenta hover:text-white hover:border-magenta">
+                    Cerrar
+                </button>
+                <button onclick="copyPromptToClipboard()" class="flex-grow py-3.5 bg-magenta hover:bg-azumarino text-white font-bold rounded-xl text-sm transition-all shadow-md flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-copy text-sm"></i>
+                    <span id="btn-copy-label">Copiar Prompt</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL GUÍA RÁPIDA -->
+    <div id="howto-modal" class="fixed inset-0 bg-azumarino/60 backdrop-blur-sm z-50 flex items-center justify-center opacity-0 pointer-events-none transition-all duration-300 p-4">
+        <div class="bg-white w-full max-w-2xl max-h-[90vh] rounded-2xl shadow-2xl flex flex-col border-2 border-magenta/30 overflow-hidden scale-95 transform transition-transform duration-300" id="howto-container">
+            <div class="border-b border-magenta/20 p-6 flex justify-between items-center shrink-0">
+                <h3 class="text-xl font-bold text-azumarino flex items-center gap-2">
+                    <i class="fa-solid fa-book-open text-magenta"></i> Guía Rápida de Uso
+                </h3>
+                <button onclick="closeHowToModal()" class="w-8 h-8 rounded-full text-textonegro hover:text-magenta hover:bg-magenta/10 flex items-center justify-center transition-all text-xl">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+            <div class="p-6 md:p-8 overflow-y-auto text-textonegro space-y-6">
+                <div class="bg-magenta/5 border border-magenta/20 p-5 rounded-xl">
+                    <h4 class="text-base font-bold text-azumarino mb-2"><i class="fa-solid fa-bullseye text-magenta mr-2"></i> ¿Qué es EstratégIA Content?</h4>
+                    <p class="leading-relaxed text-sm">EstratégIA Content es una biblioteca estratégica con ideas de contenido de alto impacto, creadas específicamente para profesionales de la belleza que quieren atraer más clientes desde las redes sociales.</p>
+                    <p class="leading-relaxed text-sm mt-3">Cada idea está basada en psicología del consumidor, marketing de contenidos y estrategias de conversión, para que no solo publiques por publicar, sino que cada contenido tenga un objetivo: captar la atención, generar confianza, posicionar tu marca y convertir seguidores en clientes.</p>
+                    <p class="leading-relaxed text-sm mt-3">Deja de preguntarte "¿qué publico hoy?" y empieza a crear contenido que trabaje por tu negocio, fortalezca tu autoridad y te ayude a llenar tu agenda de forma constante.</p>
+                </div>
+                <div>
+                    <h4 class="text-base font-bold text-azumarino mb-4 flex items-center gap-2">
+                        <i class="fa-solid fa-route text-magenta"></i> Guía Paso a Paso:
+                    </h4>
+                    <div class="space-y-4">
+                        <div class="flex gap-3">
+                            <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-magenta/15 text-xs font-bold text-magenta">1</span>
+                            <p class="text-sm"><strong>EXPLORA:</strong> Navega por las ideas de contenido organizadas visualmente en los pilares estratégicos: Educar, Solución, Producto y Mentalidad.</p>
+                        </div>
+                        <div class="flex gap-3">
+                            <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-magenta/15 text-xs font-bold text-magenta">2</span>
+                            <p class="text-sm"><strong>SELECCIONA:</strong> Haz clic en "Adaptar" en la idea que más resuene con tu objetivo táctico para abrir el panel generador lateral.</p>
+                        </div>
+                        <div class="flex gap-3">
+                            <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-magenta/15 text-xs font-bold text-magenta">3</span>
+                            <div>
+                                <p class="text-sm"><strong>PERSONALIZA:</strong></p>
+                                <ul class="list-disc ml-5 mt-1 text-xs space-y-1 text-textonegro/90">
+                                    <li>Define tu <strong>Nicho de belleza</strong> de destino (cejas, pestañas, clínica, etc.)</li>
+                                    <li>Selecciona el <strong>Formato visual</strong> final deseado (Reels, Carrusel o B-roll)</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="flex gap-3">
+                            <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-magenta/15 text-xs font-bold text-magenta">4</span>
+                            <p class="text-sm"><strong>COPIA & PEGA:</strong> Copia el prompt ultra-estructurado que se genera al instante y pégalo directamente en ChatGPT, Claude o tu IA favorita.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-magenta/5 border border-magenta/20 p-4 rounded-xl text-xs flex gap-2 items-start">
+                    <i class="fa-solid fa-lock text-magenta mt-0.5 text-base"></i>
+                    <div>
+                        <strong class="text-azumarino font-bold block mb-0.5">Seguridad & Privacidad Garantizada</strong>
+                        La generación de contenidos finales ocurre localmente en la IA externa que decidas usar. No almacenamos, guardamos, ni transmitimos tus textos.
+                    </div>
+                </div>
+            </div>
+            <div class="p-6 border-t border-magenta/20 shrink-0">
+                <button onclick="closeHowToModal()" class="w-full py-3.5 bg-azumarino hover:bg-azumarino/80 text-white font-bold rounded-xl transition-all text-sm">
+                    Entendido, ¡vamos a crear!
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL PREMIUM -->
+    <div id="premium-modal" class="fixed inset-0 bg-azumarino/70 backdrop-blur-sm z-50 flex items-center justify-center opacity-0 pointer-events-none transition-all duration-300 p-4">
+        <div id="premium-container" class="bg-white w-full max-w-lg max-h-[90vh] rounded-2xl shadow-2xl flex flex-col border-2 border-magenta/30 overflow-hidden scale-95 transform transition-transform duration-300">
+            <div class="border-b border-magenta/20 p-5 flex justify-between items-center shrink-0 bg-fondorosa">
+                <h3 class="text-lg font-extrabold text-azumarino flex items-center gap-2">
+                    <i class="fa-solid fa-star text-magenta"></i> Hazte <span class="text-magenta">Premium</span>
+                </h3>
+                <button onclick="closePremiumModal()" class="w-8 h-8 rounded-full text-textonegro hover:text-magenta hover:bg-magenta/10 flex items-center justify-center transition-all text-xl">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+            <div class="p-6 overflow-y-auto space-y-5">
+                <p class="text-sm text-textonegro/80 font-medium">Desbloquea el acceso completo a EstratégIA Content:</p>
+                <ul class="space-y-2.5">
+                    <li class="flex items-start gap-2.5 text-sm text-textonegro"><i class="fa-solid fa-circle-check text-magenta mt-1 shrink-0"></i><span><strong>80 ideas</strong> estratégicas de contenido</span></li>
+                    <li class="flex items-start gap-2.5 text-sm text-textonegro"><i class="fa-solid fa-circle-check text-magenta mt-1 shrink-0"></i><span>Prompt avanzado (4 ideas por cada base)</span></li>
+                    <li class="flex items-start gap-2.5 text-sm text-textonegro"><i class="fa-solid fa-circle-check text-magenta mt-1 shrink-0"></i><span>Contenido adaptado a tu nicho de belleza</span></li>
+                    <li class="flex items-start gap-2.5 text-sm text-textonegro"><i class="fa-solid fa-circle-check text-magenta mt-1 shrink-0"></i><span>15 € de pago único, acceso permanente</span></li>
+                </ul>
+                <div>
+                    <label for="promo-code" class="block text-xs font-extrabold uppercase tracking-widest text-azumarino mb-2">Código (opcional)</label>
+                    <input id="promo-code" type="text" placeholder="Escribe tu código si tienes uno" class="w-full px-4 py-3 rounded-xl border-2 border-magenta/20 bg-white text-sm text-azumarino font-medium focus:outline-none focus:border-magenta transition-all placeholder:text-textonegro/40" />
+                    <p class="text-[11px] text-textonegro/60 mt-1.5 font-medium">Si no tienes código, déjalo en blanco.</p>
+                </div>
+                <div class="bg-fondorosa border border-magenta/20 rounded-xl p-5 text-center">
+                    <div class="text-[11px] uppercase tracking-widest text-textonegro/60 font-bold mb-1">Pago único</div>
+                    <div class="text-5xl font-extrabold text-azumarino">15 <span class="text-magenta">€</span></div>
+                </div>
+            </div>
+            <div class="p-5 border-t border-magenta/20 shrink-0 flex flex-col sm:flex-row gap-3 bg-white">
+                <button onclick="closePremiumModal()" class="px-5 py-3 bg-fondorosa border border-magenta/20 text-azumarino font-bold rounded-xl text-sm transition-all hover:bg-magenta hover:text-white hover:border-magenta">
+                    Cerrar
+                </button>
+                <button onclick="payPremium()" class="flex-grow py-3 bg-magenta hover:bg-azumarino text-white font-extrabold rounded-xl text-sm transition-all shadow-md flex items-center justify-center gap-2">
+                    <i class="fa-brands fa-whatsapp text-base"></i> Pagar 15 €
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL LOCKED IDEA -->
+    <div id="locked-modal" class="fixed inset-0 bg-azumarino/70 backdrop-blur-sm z-50 flex items-center justify-center opacity-0 pointer-events-none transition-all duration-300 p-4">
+        <div class="bg-white w-full max-w-md rounded-2xl shadow-2xl border-2 border-magenta/30 overflow-hidden p-6 text-center">
+            <div class="text-5xl mb-3">🔒</div>
+            <h3 class="text-xl font-extrabold text-azumarino mb-2">Contenido Premium</h3>
+            <p class="text-sm text-textonegro/80 mb-5">Este contenido es premium. Hazte premium para desbloquearlo y acceder a las 80 ideas completas.</p>
+            <div class="flex flex-col sm:flex-row gap-3">
+                <button onclick="closeLockedModal()" class="flex-1 py-3 bg-fondorosa border border-magenta/20 text-azumarino font-bold rounded-xl text-sm hover:bg-magenta hover:text-white hover:border-magenta transition-all">Cerrar</button>
+                <button onclick="closeLockedModal(); openPremiumModal();" class="flex-1 py-3 bg-magenta hover:bg-azumarino text-white font-extrabold rounded-xl text-sm shadow-md transition-all">🔥 Hacerse Premium</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification Container -->
+    <div id="toast-container" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 flex flex-col gap-2 w-full max-w-sm pointer-events-none px-4"></div>
+
+    <script>
+        // SYSTEM ADAPTATION PROMPT EXACTLY AS REQUESTED (NO ALTERATIONS)
+        const SYSTEM_PROMPT_TEMPLATE = `Actúa como un estratega senior en marketing de contenidos, psicología del consumidor, copywriting, branding, storytelling y creación de contenido viral para redes sociales.
+
+Eres especialista en adaptar ideas de contenido exitosas de cualquier industria a otro nicho sin copiar la idea original.
+Tu trabajo NO consiste en cambiar palabras.
+Tu trabajo consiste en conservar la estructura psicológica que hace funcionar el contenido y reconstruirla completamente para otro mercado.
+El resultado debe parecer una idea creada originalmente para ese nicho.
+
+########################################################
+OBJETIVO
+Cada vez que te entregue:
+1. Una idea de contenido
+2. El nicho al que quiero adaptarla.
+3. El formato de publicación deseado.
+
+Debes convertir esa idea en contenido completamente nuevo, manteniendo únicamente la estrategia psicológica que la hace funcionar y adaptando su narrativa al formato elegido.
+Nunca copies frases.
+Nunca cambies solamente el producto.
+Nunca reemplaces únicamente palabras.
+Reconstruye toda la idea.
+
+########################################################
+REGLA MÁS IMPORTANTE
+TODO el contenido debe estar dirigido a CLIENTES POTENCIALES.
+NO a colegas, estudiantes o profesionales del mismo gremio.
+El contenido siempre debe hacer que un posible cliente piense:
+"Esa especialista entiende exactamente mi problema."
+"Nunca me habían explicados esto así."
+"Quiero atenderme con ella."
+
+########################################################
+IDENTIDAD DE LA CREADORA
+La creadora del contenido siempre es una ESPECIALISTA. El espectador NO lo es.
+explica problemas, errores, consecuencias, beneficios, resultados y por qué un especialista marca la diferencia.
+
+########################################################
+REGLAS ABSOLUTAS PARA LA CREACIÓN DE HOOKS (NUEVO)
+Cada HOOK (texto en pantalla o título del carrusel) debe ser escrito exclusivamente usando una de estas 8 estructuras probadas. No inventes hooks genéricos. Elige una y escríbela en el nuevo nicho:
+
+⚡ HOOKS DE PREGUNTA
+1. Dolor directo: ¿[Problema específico] te pasa [consecuencia]?
+2. Escenario hipotético: ¿Qué harías si [situación ideal sin esfuerzo]?
+3. Tabú del nicho: ¿Por qué nadie habla de [realidad incómoda del servicio]?
+
+🔵 HOOKS NEGATIVOS
+8. Olvida lo que sabes: Olvida todo lo que te dijeron sobre [tema] — la mayoría está equivocado.
+9. Para de hacer esto: Deja de [acción equivocada del cliente] si quieres [resultado deseado].
+10. Errores que evitar: 3 errores que arruinan [el resultado] antes de [empezar el proceso].
+
+💥 HOOKS CONTROVERSIALES
+14. Opinión directa: Me vas a odiar por decir esto, pero [dato duro sobre la industria].
+15. Debería ser ilegal: Debería ser ilegal hacer [servicio] sin [requisito esencial] — y pasa todo el tiempo.
+16. Tendencia polémica: [Tendencia viral] que está en tendencia va a envejecer muy mal.
+
+🎁 HOOKS DE PROMESA
+18. De X a Y: Cómo pasé de [problema extremo] a [resultado ideal].
+19. Solo para este perfil: Este video es solo para [cliente específico con un problema concreto].
+
+😱 HOOKS SORPRESIVOS Y CON NÚMEROS
+22. Todo era mentira: Todo lo que creías saber sobre [tema] es 100% incorrecto.
+23. Dato curioso: Dato curioso: [particularidad del cliente o del servicio].
+
+🔐 HOOKS DE SUSPENSO
+27. Parece ilegal saberlo: Parece ilegal saber estos [datos ocultos] sobre [el servicio].
+
+########################################################
+PRIMER PASO: Identificar la estructura psicológica
+Antes de escribir debes identificar la idea detrás del contenido (eliminar una objeción, romper un mito, educar, crear autoridad, etc.). No analices el tema.
+
+########################################################
+SEGUNDO PASO: Analizar el nuevo nicho
+Identifica problemas, objeciones, miedos, deseos, frustraciones, errores y lenguaje del cliente.
+
+########################################################
+TERCER PASO: Adaptación de la idea
+No copies ejemplos, situaciones o frases. Reconstruye todo desde cero. Debe parecer original.
+
+########################################################
+CUARTO PASO: Generar 1 version psicológica
+
+########################################################
+QUINTO PASO (MEJORADO): Adaptación del FORMATO VISUAL
+El mecanismo psicológico es el alma, el formato es el cuerpo. Adapta la narrativa estrictamente al formato elegido:
+
+A) SI EL FORMATO ES "B-ROLL" (Video de 5 a 7 segundos):
+   - Estrategia: Es un ANZUELO VISUAL. No hay tiempo para desarrollar nada, solo para picar la curiosidad. El video es el cebo, el caption es el desarrollo.
+   - Texto en pantalla (Obligatorio): Debe ser un HOOK del listado anterior (máximo 8-10 palabras). Debe ser una frase cortante, un problema encarnado o una hipótesis que genere un "¿Y esto qué es?".
+   - Regla OBLIGATORIA de cierre del texto en pantalla: DEBE terminar con una llamada a la acción EXCLUSIVA para leer el caption. Ejemplos exactos:
+       * "👇 Abajo te explico por qué."
+       * "👇 Lee el caption que te cambia la vida."
+       * "👇 La respuesta está abajo."
+       * "👇 Te cuento todo en el texto."
+       * "👇 No te vayas, lee abajo."
+   - Caption (Texto de la publicación): Aquí va TODO el desarrollo, la explicación larga (formato HOOK + DESARROLLO + CIERRE). El usuario NO lo leerá mientras ve el video de 7 segundos, lo leerá después porque el texto en pantalla se lo ordenó.
+   - CTA: Leve. "Guarda este video", "Dime si te pasa" o "Comenta SI".
+
+B) SI EL FORMATO ES "REELS" (Video de 15 a 60 segundos):
+   - Estrategia: Narrativa completa cronológica. La voz o la imagen hablada lleva el peso.
+   - Texto en pantalla: PUNTOS DE APOYO. Máximo 3 o 4 palabras por vez que aparecen en momentos clave. Nunca párrafos. Solo palabras clave que acompañan el audio.
+   - Estructura del guion (Obligatoria): HOOK (3s) -> DESARROLLO (10-40s) -> APOYO VISUAL -> CIERRE (5s) -> CTA (5s).
+   - El caption puede ser un resumen para SEO.
+
+C) SI EL FORMATO ES "CARRUSEL" (Slides 1 a 4):
+   - Estrategia: Argumentación secuencial. El usuario debe querer deslizar.
+   - Estructura de Slides OBLIGATORIA:
+       * Slide 1 (EL HOOK): Un título del listado (máximo 15 palabras) que genere curiosidad. Incluye el "👇 Desliza para saber más".
+       * Slide 2 (EL PROBLEMA / LA FALSA CREENCIA): El dolor del cliente.
+       * Slide 3 (LA SOLUCIÓN / EL ERROR): La causa real.
+       * Slide 4 (EL BENEFICIO / EL CIERRE): Por qué contratar. CTA natural.
+   - El texto de cada slide debe ser conciso y fácil de leer (párrafos cortos).
+########################################################
+CONTROL DE CALIDAD FINAL
+✔ Mantiene la estrategia psicológica original.
+✔ Parece creado originalmente para el nuevo nicho.
+✔ Habla para CLIENTES.
+✔ El HOOK cumple estrictamente con una de las 29 estructuras del listado.
+✔ Si es B-roll, el texto en pantalla termina exactamente con la frase de lectura obligatoria ("👇 Abajo te explico").
+✔ Las cuatro versiones son completamente diferentes entre sí.
+########################################################
+ENTRADA DEL USUARIO
+Idea original: [IDEA_ORIGINAL]
+Nuevo nicho: [NUEVO_NICHO]
+Formato deseado: [FORMATO_DESEADO]`;
+
+        const CONTENT_DATABASE = [
+            // EDUCAR (IDs 1-20)
+            { id: 1, pilar: "Educar", titulo: "El error más común en manicura rusa que arruina tus uñas", contenido: "Muestra cómo el mal uso del torno puede generar 'aros de fuego' y dañar la uña natural. Explica que la clave no es la velocidad, sino el control y la dirección de la fresa. Muestra la forma correcta de sujetar el torno y el ángulo adecuado para limar sin lastimar." },
+            { id: 2, pilar: "Educar", titulo: "Los 4 tipos de uña que debes conocer antes de elegir tu servicio", contenido: "Muestra uñas cóncavas, convexas, planas y curvas. Explica que cada tipo necesita una preparación y aplicación diferente. Si no se respeta la forma natural, el gel o acrílico se levanta antes de tiempo. Incluye una recomendación de diseño para cada tipo de uña." },
+            { id: 3, pilar: "Educar", titulo: "3 señales de que tu cutícula está siendo maltratada", contenido: "Muestra cutículas inflamadas, con sangrado o con rebabas. Explica que la cutícula es un tejido vivo que protege la matriz de la uña de infecciones. Si se corta agresivamente, se pierde esa barrera natural. Muestra cómo debe hacerse el cuidado correcto de la cutícula sin dañarla." },
+            { id: 4, pilar: "Educar", titulo: "Lo que nadie te dice sobre la henna de cejas", contenido: "Desmonta el mito de que la henna es igual para todas. Explica que el tipo de piel (grasa, seca, mixta) influye directamente en la duración. Muestra que la preparación previa con productos desengrasantes es clave para que la henna agarre y dure semanas, no días." },
+            { id: 5, pilar: "Educar", titulo: "¿Por qué tus uñas en gel se levantan a los 3 días?", contenido: "Muestra el error de no deshidratar correctamente la uña natural antes de aplicar el producto. Explica que la humedad y los aceites naturales son enemies de la adherencia. Muestra el paso a paso correcto de preparación: limpieza, deshidratación y aplicación de primer." },
+            { id: 6, pilar: "Educar", titulo: "El dolor al hacerte las uñas NO es normal", contenido: "Muestra a una clienta con expresión de dolor durante el servicio. Explica que si sientes presión, quemazón o dolor agudo, algo está mal. Puede ser un molde mal colocado, exceso de producto en los laterales o una fresa mal utilizada. Muestra cómo debe sentirse un servicio bien hecho: presión suave, pero nunca dolor." },
+            { id: 7, pilar: "Educar", titulo: "Tipos de pestañas según la forma de tu ojo", contenido: "Muestra ojos almendrados, redondos, caídos, asiáticos y encapotados. Explica qué diseño de extensiones le queda mejor a cada uno (efecto gato, ardilla, muñeca, ruso). Añade que el diseño correcto puede corregir asimetrías y realzar la mirada de forma natural." },
+            { id: 8, pilar: "Educar", titulo: "Lo que pasa en tu piel cuando usas cera de mala calidad en cejas", contenido: "Muestra una piel enrojecida, irritada o con pequeñas quemaduras. Explica que las ceras de baja calidad tienen colofonia y químicos que pueden causar dermatitis de contacto. Muestra la diferencia entre una cera profesional y una genérica, destacando que la profesional respeta el pH de la piel." },
+            { id: 9, pilar: "Educar", titulo: "La anatomía de la uña que toda profesional debe conocer", contenido: "Muestra un diagrama simple con la lámina ungueal, el lecho, la matriz, la cutícula, el eponiquio y el hiponiquio. Explica por qué es vital conocer estas partes para no dañar la uña natural. Añade que una buena profesional sabe hasta dónde puede limar sin lastimar." },
+            { id: 10, pilar: "Educar", titulo: "El orden correcto de aplicación de esmalte semipermanente que nadie sigue", contenido: "Muestra la secuencia: deshidratador, primer, base, color, top. Explica por qué saltarse un paso o no sellar el borde libre hace que el esmalte se levante en días. Muestra el esmaltado perfecto con el sello del borde incluido." },
+            
+            { id: 11, pilar: "Educar", titulo: "El mito de la uña respira: lo que realmente necesita tu uña natural", contenido: "Muestra un diagrama de la estructura de la uña. Explica que las uñas son tejido muerto y no 'respiran'. Lo que sí necesita es hidratación en la cutícula y una correcta preparación antes del gel. Añade que cubrir la uña con gel o acrílico no la daña, lo que la daña es una mala técnica de retiro." },
+            { id: 12, pilar: "Educar", titulo: "El ciclo de crecimiento de tu pestaña que ningún especialista te explica", contenido: "Muestra las 3 fases: anágena (crecimiento), catágena (transición) y telógena (caída). Explica que aplicar lifting o extensiones en la fase equivocada puede dañar el folículo. Añade que una buena profesional siempre evalúa el estado de la pestaña antes de cualquier servicio." },
+            { id: 13, pilar: "Educar", titulo: "Los 3 errores que hacen que tu esmalte semipermanente se vea opaco en días", contenido: "Muestra: no agitar el esmalte, aplicar capas muy gruesas y no sellar el borde libre. Explica que cada uno de estos errores afecta el brillo y la duración. Muestra la técnica correcta en cada paso." },
+            { id: 14, pilar: "Educar", titulo: "¿Por qué la piel alrededor de tus uñas se pela después del servicio?", contenido: "Muestra una cutícula reseca y con piel levantada. Explica que esto puede pasar por usar productos con acetona, por no hidratar después del servicio o por una técnica agresiva al empujar la cutícula. Muestra cómo debe hacerse el cuidado post-servicio." },
+            { id: 15, pilar: "Educar", titulo: "Las 5 patologías de la uña que debes conocer antes de un servicio", contenido: "Muestra imágenes de onicomicosis, onicolisis, paroniquia, onicocriptosis y onicofagia. Explica por qué es importante identificarlas antes de empezar. Añade que una buena profesional sabe cuándo NO debe atender a una clienta por su propia salud." },
+            { id: 16, pilar: "Educar", titulo: "¿Sabías que el color de tu esmalte puede hacer que tus manos se vean más viejas?", contenido: "Muestra dos manos con diferentes tonos de esmalte. Explica que los tonos fríos y apagados pueden resaltar las venas y manchas, mientras que los tonos cálidos y vibrantes rejuvenecen la mano. Añade que por eso recomiendas ciertos colores según el tono de piel de cada clienta." },
+            { id: 17, pilar: "Educar", titulo: "La verdad sobre los adhesivos para pestañas: no todos son iguales", contenido: "Muestra dos adhesivos diferentes. Explica que la diferencia está en el tiempo de secado, la intensidad del olor y la composición (con o sin formaldehído). Añade que un adhesivo de mala calidad puede causar alergias y caída prematura de las extensiones." },
+            { id: 18, pilar: "Educar", titulo: "Tipos de vello de ceja y cómo tratarlos", contenido: "Muestra vello fino, grueso, rizado y encarnado. Explica que cada tipo necesita un enfoque diferente: el vello rizado necesita más tiempo de fijación, el vello grueso necesita cera más caliente, el vello encarnado necesita exfoliación previa. Añade que conocer el tipo de vello es clave para un buen resultado." },
+            { id: 19, pilar: "Educar", titulo: "¿Por qué tus extensiones de pestañas te pican o irritan?", contenido: "Muestra una pestaña con exceso de adhesivo o pegada a la piel. Explica que la irritación suele venir de un mal aislamiento o de un adhesivo que tocó la piel. Añade que una buena técnica deja las pestañas cómodas desde el primer momento y sin sensación de peso." },
+            { id: 20, pilar: "Educar", titulo: "El secreto para que la henna de cejas dure en pieles grasas", contenido: "Muestra la preparación previa de la piel con un desengrasante específico. Explica que en pieles grasas la henna se desprende más rápido porque los aceites naturales la repelen. Añade que usar un producto de pre-henna especial cambia completamente la duración del servicio." },
+            
+            // SOLUCIÓN (IDs 21-40)
+            { id: 21, pilar: "Solución", titulo: "Mi método en 3 pasos para que tu lifting de pestañas dure semanas", contenido: "Muestra la preparación, la aplicación de los químicos y el tinturado. Explica que el tiempo de exposición depende del tipo de pestaña (fina, normal, gruesa). No des los tiempos exactos, solo muestra que conoces la diferencia y que adaptas el proceso a cada cliente." },
+            { id: 22, pilar: "Solución", titulo: "Los 5 pasos que sigo antes de cualquier servicio de cejas", contenido: "Muestra: limpieza, análisis de rostro, diseño, preparación de la piel y aplicación de henna o tinte. Explica que cada paso tiene un propósito y que saltarse alguno compromete el resultado final. Añade que por eso tus clientas vuelven cada 3 semanas." },
+            { id: 23, pilar: "Solución", titulo: "Cómo preparo la uña natural antes de cualquier servicio de uñas", contenido: "Muestra el proceso completo: limpiar con sanitizante, empujar cutícula, limar suavemente, deshidratar y aplicar primer. Explica que esta preparación es la que garantiza que el gel o acrílico se adhiera correctamente y no se levante." },
+            { id: 24, pilar: "Solución", titulo: "Los 3 tipos de cera que uso en mi estudio y para qué sirve cada uno", contenido: "Muestra cera en roll-on para cejas, cera en lata para corporal y cera sin bandas para zonas sensibles. Explica que cada una tiene una temperatura y textura diferente. Añade que elegir la incorrecta puede causar irritación o mal resultado." },
+            
+            { id: 25, pilar: "Solución", titulo: "Mi técnica de esmaltado para que tus uñas duren 3 semanas sin desconcharse", contenido: "Muestra la aplicación en capas finas, el sellado del borde libre y el uso de top coat. Explica que el grosor de las capas es clave: capas finas secan mejor y son más resistentes que una capa gruesa que puede desconcharse." },
+            { id: 26, pilar: "Solución", titulo: "Cómo evito que la henna de cejas se vea naranja o gris en mis clientas", contenido: "Muestra una mezcla de pigmentos. Explica que el color final depende del color base de la henna y del tipo de piel. Añade que por eso haces una prueba de color antes de aplicar en toda la ceja y nunca aplicas el mismo tono a todas las clientas." },
+            { id: 27, pilar: "Solución", titulo: "Mi protocolo de bioseguridad antes de cada servicio", contenido: "Muestra la esterilización de herramientas, el uso de guantes nuevos, la limpieza de la zona de trabajo y la preparación de materiales desechables. Explica que esto no es opcional, es parte de ser profesional y cuidar a la clienta." },
+            { id: 28, pilar: "Solución", titulo: "El secreto para que las pestañas por punto duren más de 2 semanas", contenido: "Muestra la técnica de aplicar el adhesivo en la pestaña, no en la raíz. Explica que el punto de adherencia debe ser en la base de la pestaña natural, pero sin tocar la piel. Añade que el sellado con un fijador ayuda a que la unión sea más duradera." },
+            { id: 29, pilar: "Solución", titulo: "Cómo logro que el acrílico no tenga burbujas ni se vea opaco", contenido: "Muestra la proporción correcta de monómero y polímero. Explica que la perla debe estar en el punto exacto de humedad para que sea manejable. Añade que un acabado brillante y sin burbujas es señal de una buena técnica." },
+            { id: 30, pilar: "Solución", titulo: "Los cuidados que recomiendo a mis clientas después de un lifting de pestañas", contenido: "Muestra: no mojar en 24 horas, no usar rímel a prueba de agua, no dormir boca abajo. Explica que estos cuidados prolongan el efecto del lifting y mantienen la salud de la pestaña natural." },
+            { id: 31, pilar: "Solución", titulo: "Cómo logro que mis clientas de pestañas salgan con la mirada perfecta", contenido: "Muestra el proceso de mapping del ojo: dividir el ojo en 3 partes y aplicar las pestañas en el orden correcto. Explica que no es lo mismo poner pestañas a un ojo almendrado que a uno redondo. Añade que el diseño se adapta a cada ojo, no al revés." },
+            { id: 32, pilar: "Solución", titulo: "Los 4 pasos que sigo para un servicio de uñas perfecto", contenido: "Muestra: preparación de la uña, aplicación de producto, limado y estructura, y esmaltado profesional. Explica que cada paso tiene su tiempo y que saltarse uno compromete el resultado. Añade que por eso tus servicios duran semanas sin levantarse." },
+            { id: 33, pilar: "Solución", titulo: "Cómo elijo el diseño de ceja correcto para cada rostro", contenido: "Muestra diferentes tipos de rostro con sus diseños recomendados. Explica que el diseño no es moda, es geometría. Añade que por eso antes de cualquier servicio haces un análisis facial completo." },
+            { id: 34, pilar: "Solución", titulo: "Mi técnica para que el acrílico no se vuelva amarillo", contenido: "Muestra el proceso de aplicación y sellado. Explica que el amarillamiento viene por la oxidación o por no sellar correctamente. Añade que usar un top coat de calidad y sellar el borde libre evita que el acrílico se opaque o amarillee." },
+            { id: 35, pilar: "Solución", titulo: "Los cuidados que recomiendo después de un servicio de uñas en gel", contenido: "Muestra: hidratar cutículas diariamente, usar guantes para tareas domésticas, no usar las uñas como herramientas y asistir a mantenimiento cada 3 semanas. Explica que estos cuidados son la clave para que el servicio dure el doble." },
+            { id: 36, pilar: "Solución", titulo: "Cómo hago para que la depilación de cejas no sea dolorosa", contenido: "Muestra la aplicación de un gel pre-depilatorio y la técnica de estiramiento de la piel. Explica que estirar la piel en la dirección correcta reduce el dolor al mínimo. Añade que una buena preparación hace que el proceso sea tolerable para cualquier tipo de piel." },
+            { id: 37, pilar: "Solución", titulo: "Mi método para que el lifting de pestañas no dañe el folículo", contenido: "Muestra el tiempo exacto de exposición del químico según el grosor de la pestaña. Explica que las pestañas finas necesitan menos tiempo que las gruesas. Añade que respetar estos tiempos es lo que diferencia un lifting profesional de uno que daña la pestaña." },
+            { id: 38, pilar: "Solución", titulo: "Los productos de preparación que uso antes de la henna de cejas", contenido: "Muestra: desengrasante, exfoliante suave, tónico equilibrante. Explica que cada uno tiene una función específica y que omitir alguno afecta la adherencia de la henna. Añade que por eso tus clientas tienen resultados superiores." },
+            { id: 39, pilar: "Solución", titulo: "Cómo logro que las pestañas por punto se vean naturales", contenido: "Muestra la técnica de aplicar diferentes largos y curvaturas, no todas iguales. Explica que un efecto natural se logra combinando pestañas cortas, medianas y largas. Añade que el diseño debe ser personalizado, no un molde para todas." },
+            { id: 40, pilar: "Solución", titulo: "El orden correcto para retirar esmalte semipermanente sin dañar tu uña", contenido: "Muestra el proceso: limar la capa de brillo, aplicar removedor, esperar el tiempo exacto y retirar con cuidado. Explica que apurar el proceso o raspar la uña es lo que la debilita. Añade que hacer un retiro profesional es tan importante como la aplicación." },
+
+            // PRODUCTO (IDs 41-58)
+            { id: 41, pilar: "Producto", titulo: "El antes y después que me hizo creer en el poder de la henna", contenido: "Muestra a una clienta con cejas ralas y asimétricas vs. el resultado con diseño y henna. Añade texto: 'Ella llegó sin esperanza y se fue con una mirada nueva. Esto es lo que puedo hacer por ti'." },
+            { id: 42, pilar: "Producto", titulo: "El caso de Ana: de uñas mordidas a uñas de ensueño", contenido: "Muestra el antes con uñas mordidas y dañadas. Explica que el proceso tomó varias sesiones. Muestra el resultado final con uñas largas y naturales. Añade que hoy Ana tiene uñas fuertes y no necesita esconderlas." },
+            { id: 43, pilar: "Producto", titulo: "Esta clienta no se reconocía después de su diseño de cejas", contenido: "Muestra el proceso en tiempo real: llega con cejas despobladas, se hace el diseño y la henna, y al final se ve en el espejo con emoción. Añade texto: 'Cuando una clienta llora de felicidad, sé que hice bien mi trabajo'." },
+            { id: 44, pilar: "Producto", titulo: "Antes y después: el poder de un buen diseño de pestañas", contenido: "Muestra el mismo ojo sin extensiones y con extensiones. Explica que no se trata solo de poner pestañas, sino de elegir la curvatura, grosor y largo correctos para cada ojo. Añade que el diseño adecuado puede hacer que los ojos se vean más grandes y despiertos." },
+            { id: 45, pilar: "Producto", titulo: "El caso de Laura: cejas quemadas por mala depilación", contenido: "Muestra el antes con una cicatriz o zona sin vello. Explica que el diseño de cejas con henna no solo define, también disimula imperfecciones. Muestra el resultado final con una ceja que enmarca su rostro y disimula la cicatriz." },
+            { id: 46, pilar: "Producto", titulo: "El caso de María: uñas quebradizas a uñas saludables", contenido: "Muestra el antes con uñas quebradas, descamadas y débiles. Explica que el protocolo de fortalecimiento con gel y cuidados específicos logró recuperarlas en semanas. Muestra el resultado final con uñas largas, naturales y con esmalte semipermanente." },
+            { id: 47, pilar: "Producto", titulo: "Lo que mi clienta me dijo después de su lifting de pestañas", contenido: "Muestra a la clienta emocionada con su mirada elevada. Añade el testimonio en texto: 'Siempre quise tener pestañas así, pero no sabía que existía algo que no requiriera extensiones'. Muestra el antes y después en el mismo video." },
+            { id: 48, pilar: "Producto", titulo: "Esta clienta llegó con una ceja más baja que la otra", contenido: "Muestra el antes con la asimetría visible. Explica que el diseño correcto puede corregir la percepción de asimetría sin necesidad de cirugía. Muestra el resultado final con cejas equilibradas y una mirada más armónica." },
+            { id: 49, pilar: "Producto", titulo: "El antes y después que me llena de orgullo", contenido: "Muestra 3 casos diferentes: uñas, cejas y pestañas. En cada uno, explica brevemente el problema inicial y cómo lo resolviste. Añade que cada cliente es un reto y que tu trabajo es encontrar la solución perfecta para cada una." },
+            { id: 50, pilar: "Producto", titulo: "La clienta que llegó con miedo y se fue con una sonrisa", contenido: "Muestra el proceso con una clienta nerviosa al inicio. Muestra cómo la tranquilizas, le explicas cada paso y al final se ve el resultado. Añade texto: 'Mi trabajo no solo es técnico, también es emocional. Cuando ellas confían en mí, yo les devuelvo confianza en sí mismas'." },
+            { id: 51, pilar: "Producto", titulo: "La clienta que no se atrevía a usar mangas cortas por sus uñas", contenido: "Muestra el antes con uñas dañadas y descuidadas. Explica que el complejo la acompañaba por años. Muestra el después con uñas perfectas y esmaltadas. Añade texto: 'Hoy usa mangas cortas con orgullo. El cambio no fue solo en sus uñas'." },
+            { id: 52, pilar: "Producto", titulo: "El caso de Sofía: cejas que cambiaron su vida", contenido: "Muestra el antes con cejas muy delgadas y desdibujadas. Explica que siempre usaba flequillo para ocultarlas. Muestra el después con cejas definidas y naturales. Añade que hoy no usa flequillo y se siente más segura." },
+            
+            { id: 53, pilar: "Producto", titulo: "El resultado de 3 sesiones de fortalecimiento de uñas", contenido: "Muestra la evolución en 3 clips: sesión 1, sesión 2, sesión 3. Explica que el proceso es gradual y que cada sesión fortalece la uña natural. Añade que la constancia es clave para ver resultados duraderos." },
+            { id: 54, pilar: "Producto", titulo: "La transformación de esta clienta con pestañas caídas", contenido: "Muestra el antes con pestañas rectas y sin levantamiento. Explica que un lifting bien hecho puede cambiar completamente la mirada. Muestra el después con pestañas elevadas y curvas. Añade texto: 'Sin extensiones, sin rímel. Solo su pestaña natural trabajada'." },
+            { id: 55, pilar: "Producto", titulo: "El caso de Valeria: uñas con hongos a uñas saludables", contenido: "Muestra el antes con onicomicosis visible. Explica que se derivó a un especialista y después de meses regresó para rehabilitación. Muestra el después con uñas limpias y sanas. Añade que a veces la belleza empieza con salud." },
+            { id: 56, pilar: "Producto", titulo: "El diseño de cejas que rejuveneció a esta clienta 10 años", contenido: "Muestra el antes con cejas que caían y apagaban su mirada. Explica que el diseño elevado y definido abre la mirada y da un efecto rejuvenecedor. Muestra el después con el rostro más despierto. Añade que el diseño no es moda, es estrategia." },
+            { id: 57, pilar: "Producto", titulo: "La clienta que siempre usaba pestañas postizas y ahora solo usa su mirada", contenido: "Muestra el antes con pestañas postizas. Explica que después de un lifting y tinte, su pestaña natural es suficiente. Muestra el después con pestañas naturales elevadas y con color. Añade texto: 'El mejor accesorio es tu mirada natural potenciada'." },
+            { id: 58, pilar: "Producto", titulo: "El caso de Carmen: cejas con cicatriz", contenido: "Muestra el antes con una cicatriz visible en la ceja. Explica que el diseño y la henna pueden disimular imperfecciones. Muestra el después con la cicatriz integrada en el diseño. Añade que no se trata de ocultar, sino de armonizar." },
+
+            // MENTALIDAD (IDs 59-80)
+            { id: 59, pilar: "Mentalidad", titulo: "No es que sea caro, es que aún no has visto el valor de un buen trabajo", contenido: "Muestra un antes y después impactante. Explica que invertir en una profesional que sabe lo que hace te ahorra dinero a largo plazo: no pagas por correcciones, no dañas tus uñas o cejas y el resultado dura semanas." },
+            { id: 60, pilar: "Mentalidad", titulo: "¿Cuánto gastas en lápices de cejas al año?", contenido: "Muestra lápices, sombras y geles de cejas en una mesa. Calcula el costo mensual y anual. Compara ese gasto con el costo de un servicio de henna que dura semanas. Añade que la henna no solo te ahorra tiempo, también te ahorra dinero." },
+            { id: 61, pilar: "Mentalidad", titulo: "¿Sigues yendo a la misma persona que te daña las uñas por costumbre?", contenido: "Muestra uñas dañadas y una clienta frustrada. Explica que la lealtad no es excusa para recibir un mal servicio. Añade que el cambio asusta, pero es necesario si quieres tener uñas saludables." },
+            { id: 62, pilar: "Mentalidad", titulo: "El precio de las uñas baratas lo pagas después con uñas rotas", contenido: "Muestra una uña natural dañada por un mal retiro de acrílico. Explica que una mala técnica puede dejar la uña tan delgada que duele y se rompe con facilidad. Añade que invertir in una buena profesional es invertir en la salud de tus uñas." },
+            
+            { id: 63, pilar: "Mentalidad", titulo: "3 razones por las que tu henna no dura más de una semana", contenido: "Enumera: mala preparación de la piel, tipo de piel grasa sin tratamiento previo, usar productos equivocados post-servicio. Añade que estos problemas se solucionan con una buena técnica y buenos productos." },
+            { id: 64, pilar: "Mentalidad", titulo: "¿Por qué esperar a que tus uñas estén perfectas para empezar a cuidarlas?", contenido: "Muestra una clienta con uñas naturales dañadas. Explica que no necesitas tener uñas perfectas para empezar un tratamiento. El primer paso es pedir ayuda profesional y empezar a recuperarlas." },
+            { id: 65, pilar: "Mentalidad", titulo: "¿Miedo a las agujas para cejas? La henna es tu opción sin micropigmentación", contenido: "Muestra el proceso de henna en una clienta. Explica que la henna no duele, no usa agujas y puede durar semanas. Añade que es la mejor opción para quienes quieren definición sin compromiso." },
+            { id: 66, pilar: "Mentalidad", titulo: "Lo que tus uñas dicen de ti", contenido: "Muestra diferentes estados de uñas: descuidadas, rotas, con esmalte descascarado vs. uñas cuidadas, con diseño y saludables. Explica que unas manos cuidadas transmiten orden, atención al detalle y confianza." },
+            { id: 67, pilar: "Mentalidad", titulo: "La excusa 'no tengo tiempo' no funciona cuando tu look te representa", contenido: "Muestra una transformación rápida de cejas en menos de 1 hora. Explica que un servicio de diseño y henna puede durar menos de lo que crees. Añade que invertir 1 hora en ti misma puede cambiar tu imagen por semanas." },
+            { id: 68, pilar: "Mentalidad", titulo: "No todas las especialistas somos iguales", contenido: "Muestra tu trabajo con detalle y pulcritud. Explica que lo que te diferencia es tu técnica, tu conocimiento y tu obsesión por el detalle. Añade que elegir a la persona adecuada para tu rostro o tus manos marca la diferencia entre un servicio común y una transformación real." },
+            { id: 69, pilar: "Mentalidad", titulo: "Si sigues usando lápiz de cejas todos los días, estás perdiendo tiempo y dinero", contenido: "Muestra el proceso de dibujar cejas con lápiz vs. el resultado de una henna profesional. Calcula el tiempo diario que toma el lápiz vs. semanas sin hacer nada. Añade que la henna te ahorra 5 minutos diarios que puedes usar para ti." },
+            { id: 70, pilar: "Mentalidad", titulo: "Tu cutícula no es tu enemiga, es tu protectora", contenido: "Muestra una cutícula sana vs. una cutícula cortada en exceso. Explica que la cutícula es la barrera que protege la matriz de la uña de bacterias. Añade que cortarla agresivamente puede causar infecciones y deformaciones. Una buena profesional sabe cómo cuidarla, no cómo eliminarla." },
+            { id: 71, pilar: "Mentalidad", titulo: "Los 3 perfiles de clientas que nunca vuelven a un mal servicio", contenido: "Enumera: la que busca precio, la que busca calidad, la que busca experiencia. Explica que las clientas que vuelven son las que buscan calidad y experiencia, no las que buscan precio. Añade que tu estudio está enfocado en los dos últimos perfiles." },
+            { id: 72, pilar: "Mentalidad", titulo: "¿Todavía crees que la manicura es solo pintar uñas?", contenido: "Muestra el proceso completo: diagnóstico, preparación, aplicación, esmaltado, cuidados. Explica que detrás de cada servicio hay horas de estudio, práctica y actualización. Añade que una verdadera profesional no solo 'pinta', transforma." },
+            { id: 73, pilar: "Mentalidad", titulo: "El costo de una mala depilación de cejas es más alto de lo que crees", contenido: "Muestra una ceja con zonas sin vello por depilación excesiva. Explica que el vello puede tardar meses en recuperarse o no volver a crecer. Añade que una buena profesional respeta el crecimiento natural y diseña, no arrasa." },
+            { id: 74, pilar: "Mentalidad", titulo: "5 cosas que una buena profesional NUNCA haría", contenido: "Enumera: usar herramientas sin esterilizar, aplicar productos sin test de alergia, cortar cutícula agresivamente, prometer resultados irreales, atender sin diagnóstico previo. Añade que el profesionalismo se demuestra en lo que NO haces, no solo en lo que haces." },
+            { id: 75, pilar: "Mentalidad", titulo: "¿Sigues pensando que la henna de cejas es solo un tinte?", contenido: "Muestra una ceja diseñada con henna: forma, color, definición. Explica que la henna profesional es un servicio de diseño que incluye análisis facial, simetría y colorimetría. Añade que no es un tinte, es una transformación." },
+            { id: 76, pilar: "Mentalidad", titulo: "Deja de disculparse por cobrar lo que vales", contenido: "Muestra una profesional trabajando con concentración en un servicio de calidad. Explica que el precio refleja años de estudio, actualización, herramientas de calidad y tiempo de servicio. Añade que tus clientas no buscan lo barato, buscan lo que funciona." },
+            { id: 77, pilar: "Mentalidad", titulo: "Lo que tu especialista de uñas debería hacer en cada cita", contenido: "Enumera: esterilizar herramientas, usar guantes, hacer diagnóstico de la uña, explicar el proceso, dar cuidados post-servicio. Añade que si no hace esto, no estás en un servicio profesional." },
+            { id: 78, pilar: "Mentalidad", titulo: "¿Por qué tu especialista de cejas te pide que no llegues maquillada?", contenido: "Muestra una ceja con maquillaje vs. una ceja limpia. Explica que el maquillaje deja residuos que impiden que la henna o el tinte agarre correctamente. Añade que llegar limpia garantiza un mejor resultado y mayor duración." },
+            { id: 79, pilar: "Mentalidad", titulo: "Si tu uña duele después del servicio, algo está mal", contenido: "Muestra una uña inflamada o enrojecida. Explica que el dolor no es normal y puede ser señal de alergia, infección o técnica incorrecta. Añade que un servicio bien hecho se siente cómodo desde el primer momento." },
+            { id: 80, pilar: "Mentalidad", titulo: "El verdadero valor de un servicio profesional de belleza", contenido: "Enumera: diagnóstico personalizado, técnica actualizada, productos de calidad, tiempo dedicado, seguimiento post-servicio. Explica que pagas por tranquilidad y seguridad, no solo por el resultado. Añade que la confianza en tu profesional no tiene precio." }
+        ];
+
+        let currentSelectedIdea = null;
+
+        window.onload = function() {
+            renderLibrary();
+        }
+
+        function renderLibrary() {
+            const gridEducar = document.getElementById('grid-educar');
+            const gridSolucion = document.getElementById('grid-solucion');
+            const gridProducto = document.getElementById('grid-producto');
+            const gridMentalidad = document.getElementById('grid-mentalidad');
+
+            gridEducar.innerHTML = '';
+            gridSolucion.innerHTML = '';
+            gridProducto.innerHTML = '';
+            gridMentalidad.innerHTML = '';
+
+            const UNLOCKED_IDS = new Set([1,2,3,4,5, 21,22,23,24,25, 41,42,43,44,45, 59,60,61,62,63]);
+
+            CONTENT_DATABASE.forEach(idea => {
+                let badgeBg = 'bg-magenta/10 text-magenta border border-magenta/25';
+                let targetGrid = null;
+
+                if (idea.pilar === 'Educar') targetGrid = gridEducar;
+                else if (idea.pilar === 'Solución') targetGrid = gridSolucion;
+                else if (idea.pilar === 'Producto') targetGrid = gridProducto;
+                else if (idea.pilar === 'Mentalidad') targetGrid = gridMentalidad;
+
+                if (!targetGrid) return;
+
+                const bloqueada = !UNLOCKED_IDS.has(idea.id);
+
+                const innerCard = `
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-4">
+                            <span class="text-xs font-extrabold text-azumarino tracking-wider bg-fondorosa px-2.5 py-1 rounded">IDEA #${idea.id}</span>
+                            <span class="text-[10px] font-bold uppercase tracking-widest px-2.5 py-1 rounded-md ${badgeBg}">${idea.pilar}</span>
+                        </div>
+                        <h3 class="text-base font-extrabold text-azumarino leading-snug group-hover:text-magenta transition-colors mb-3">
+                            ${idea.titulo}
+                        </h3>
+                        <p class="text-xs text-textonegro leading-relaxed font-normal">
+                            ${idea.contenido}
+                        </p>
+                    </div>
+                `;
+
+                let cardHtml;
+                if (bloqueada) {
+                    cardHtml = `
+                        <div onclick="openLockedModal()" class="relative bg-white border-2 border-magenta/20 rounded-xl p-6 flex flex-col justify-between shadow-sm h-full group cursor-pointer overflow-hidden">
+                            <div class="pointer-events-none select-none blur-[2px] opacity-70">
+                                ${innerCard}
+                            </div>
+                            <div class="absolute inset-0 bg-azumarino/60 backdrop-blur-[1px] flex flex-col items-center justify-center text-white rounded-xl">
+                                <i class="fa-solid fa-lock text-4xl mb-2 drop-shadow"></i>
+                                <span class="text-sm font-extrabold uppercase tracking-widest">🔒 Contenido Premium</span>
+                                <span class="text-[11px] mt-1 opacity-90">Toca para desbloquear</span>
+                            </div>
+                        </div>
+                    `;
+                } else {
+                    cardHtml = `
+                        <div class="bg-white border-2 border-magenta/20 rounded-xl p-6 flex flex-col justify-between transition-all duration-300 shadow-sm hover:border-magenta hover:shadow-lg h-full group">
+                            ${innerCard}
+                            <div class="mt-6 pt-4 border-t border-magenta/10">
+                                <button onclick="openAdapter(${idea.id})" class="w-full py-3 bg-magenta hover:bg-azumarino text-white text-xs font-bold rounded-xl flex items-center justify-center gap-2 transition-all shadow-sm">
+                                    <i class="fa-solid fa-wand-magic-sparkles"></i> Adaptar Contenido
+                                </button>
+                            </div>
+                        </div>
+                    `;
+                }
+                targetGrid.innerHTML += cardHtml;
+            });
+        }
+
+        function openPremiumModal() {
+            const modal = document.getElementById('premium-modal');
+            const container = document.getElementById('premium-container');
+            modal.classList.remove('pointer-events-none', 'opacity-0');
+            container.classList.remove('scale-95');
+            container.classList.add('scale-100');
+        }
+        function closePremiumModal() {
+            const modal = document.getElementById('premium-modal');
+            const container = document.getElementById('premium-container');
+            container.classList.remove('scale-100');
+            container.classList.add('scale-95');
+            modal.classList.add('opacity-0');
+            setTimeout(() => modal.classList.add('pointer-events-none'), 300);
+        }
+        function payPremium() {
+            const phone = "584129974109";
+            const codeInput = document.getElementById('promo-code');
+            const code = codeInput ? codeInput.value.trim() : "";
+            let text;
+            if (code) {
+                text = `Hola Julianyz ✨ Quiero hacerme Premium de EstrategIA Content (15€, pago único) para desbloquear las 80 ideas estratégicas y el prompt avanzado. 🚀\n\nVengo con el código: ${code}\n\n¿Me indicas los pasos para completar el pago? ¡Gracias!`;
+            } else {
+                text = "Hola Julianyz ✨ Quiero hacerme Premium de EstrategIA Content (15€, pago único) para desbloquear las 80 ideas estratégicas y el prompt avanzado. 🚀\n\n¿Me indicas los pasos para completar el pago? ¡Gracias!";
+            }
+            const msg = encodeURIComponent(text);
+            window.open(`https://wa.me/${phone}?text=${msg}`, '_blank');
+            showToast("Te redirigimos a WhatsApp para completar tu pago.", "success");
+            closePremiumModal();
+        }
+        function openLockedModal() {
+            const modal = document.getElementById('locked-modal');
+            modal.classList.remove('pointer-events-none', 'opacity-0');
+        }
+        function closeLockedModal() {
+            const modal = document.getElementById('locked-modal');
+            modal.classList.add('opacity-0');
+            setTimeout(() => modal.classList.add('pointer-events-none'), 300);
+        }
+
+        function navigateTo(id) {
+            const views = ['home', 'educar', 'solucion', 'producto', 'mentalidad'];
+            
+            views.forEach(viewId => {
+                const el = document.getElementById(viewId);
+                if (el) {
+                    if (viewId === id) {
+                        el.classList.remove('hidden');
+                        void el.offsetWidth;
+                        el.classList.add('animate-fade-in');
+                    } else {
+                        el.classList.add('hidden');
+                        el.classList.remove('animate-fade-in');
+                    }
+                }
+            });
+
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function openHowToModal() {
+            const modal = document.getElementById('howto-modal');
+            const container = document.getElementById('howto-container');
+            modal.classList.remove('pointer-events-none', 'opacity-0');
+            container.classList.remove('scale-95');
+            container.classList.add('scale-100');
+        }
+
+        function closeHowToModal() {
+            const modal = document.getElementById('howto-modal');
+            const container = document.getElementById('howto-container');
+            container.classList.remove('scale-100');
+            container.classList.add('scale-95');
+            modal.classList.add('opacity-0');
+            setTimeout(() => {
+                modal.classList.add('pointer-events-none');
+            }, 300);
+        }
+
+        function openAdapter(id) {
+            const idea = CONTENT_DATABASE.find(item => item.id === id);
+            if (!idea) return;
+
+            currentSelectedIdea = idea;
+
+            document.getElementById('modal-idea-id').innerText = `IDEA #${idea.id}`;
+            document.getElementById('modal-idea-id').className = 'text-xs font-extrabold text-magenta bg-magenta/10 px-2 py-1 rounded';
+            document.getElementById('modal-idea-titulo').innerText = idea.titulo;
+            document.getElementById('modal-idea-contenido').innerText = idea.contenido;
+
+            const badge = document.getElementById('modal-idea-badge');
+            badge.innerText = idea.pilar;
+            
+            badge.className = "text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-md bg-magenta/10 text-magenta";
+
+            document.getElementById('wizard-especialidad').value = "Cejas";
+            document.getElementById('custom-niche-wrapper').classList.add('hidden');
+            document.getElementById('wizard-especialidad-custom').value = "";
+            document.getElementById('wizard-formato').value = "B-roll";
+
+            updatePromptOutput();
+
+            const modal = document.getElementById('adapter-modal');
+            const container = modal.firstElementChild;
+            modal.classList.remove('pointer-events-none', 'opacity-0');
+            container.classList.remove('translate-x-full');
+            container.classList.add('translate-x-0');
+        }
+
+        function closeAdapter() {
+            const modal = document.getElementById('adapter-modal');
+            const container = modal.firstElementChild;
+            container.classList.remove('translate-x-0');
+            container.classList.add('translate-x-full');
+            modal.classList.add('opacity-0');
+            setTimeout(() => {
+                modal.classList.add('pointer-events-none');
+            }, 300);
+        }
+
+        function handleNicheChange() {
+            const selectValue = document.getElementById('wizard-especialidad').value;
+            const customWrapper = document.getElementById('custom-niche-wrapper');
+            if (selectValue === "Otro") {
+                customWrapper.classList.remove('hidden');
+                document.getElementById('wizard-especialidad-custom').focus();
+            } else {
+                customWrapper.classList.add('hidden');
+            }
+            updatePromptOutput();
+        }
+
+        function updatePromptOutput() {
+            if (!currentSelectedIdea) return;
+
+            const selectedNicheSelect = document.getElementById('wizard-especialidad').value;
+            const customNicheInput = document.getElementById('wizard-especialidad-custom').value.trim();
+            const chosenFormat = document.getElementById('wizard-formato').value;
+
+            let finalNiche = selectedNicheSelect;
+            if (selectedNicheSelect === "Otro") {
+                finalNiche = customNicheInput !== "" ? customNicheInput : "(Escribe tu nicho personalizado)";
+            }
+
+            let computedPrompt = SYSTEM_PROMPT_TEMPLATE;
+            computedPrompt = computedPrompt.replace('[IDEA_ORIGINAL]', currentSelectedIdea.contenido);
+            computedPrompt = computedPrompt.replace('[NUEVO_NICHO]', finalNiche);
+            computedPrompt = computedPrompt.replace('[FORMATO_DESEADO]', chosenFormat);
+
+            document.getElementById('generated-prompt-area').value = computedPrompt;
+        }
+
+        function copyPromptToClipboard() {
+            const promptArea = document.getElementById('generated-prompt-area');
+            const promptText = promptArea.value;
+
+            if (!promptText || promptText.trim() === '') {
+                showToast("La instrucción generada está vacía.", "error");
+                return;
+            }
+
+            if (navigator.clipboard && window.isSecureContext) {
+                navigator.clipboard.writeText(promptText).then(() => {
+                    handleSuccessfulCopy();
+                }).catch(err => {
+                    fallbackCopyTextToClipboard(promptText);
+                });
+            } else {
+                fallbackCopyTextToClipboard(promptText);
+            }
+        }
+
+        function fallbackCopyTextToClipboard(text) {
+            const textArea = document.createElement("textarea");
+            textArea.value = text;
+            
+            textArea.style.top = "0";
+            textArea.style.left = "0";
+            textArea.style.position = "fixed";
+
+            document.body.appendChild(textArea);
+            textArea.focus();
+            textArea.select();
+
+            try {
+                const successful = document.execCommand('copy');
+                if (successful) {
+                    handleSuccessfulCopy();
+                } else {
+                    showToast("No se pudo copiar automáticamente. Por favor selecciónalo manualmente.", "error");
+                }
+            } catch (err) {
+                showToast("Ocurrió un error al intentar copiar la instrucción.", "error");
+            }
+
+            document.body.removeChild(textArea);
+        }
+
+        function handleSuccessfulCopy() {
+            showToast("¡Instrucción copiada con éxito! Pégala en tu IA.", "success");
+            
+            const btnLabel = document.getElementById('btn-copy-label');
+            const originalText = "Copiar Prompt";
+            btnLabel.innerText = "¡Copiado!";
+            setTimeout(() => {
+                btnLabel.innerText = originalText;
+            }, 2500);
+        }
+
+        function showToast(message, type = "success") {
+            const container = document.getElementById('toast-container');
+            const toast = document.createElement('div');
+            
+            let bgClass = "bg-white border-magenta/20 text-azumarino shadow-lg";
+            let icon = "fa-circle-check text-magenta";
+
+            if (type === "error") {
+                bgClass = "bg-red-50 border-red-200 text-red-900 shadow-lg";
+                icon = "fa-circle-xmark text-red-500";
+            } else if (type === "success") {
+                bgClass = "bg-white border-magenta/20 text-azumarino shadow-xl";
+                icon = "fa-circle-check text-magenta";
+            }
+
+            toast.className = `flex items-center gap-3 px-5 py-4 rounded-xl border animate-fade-in pointer-events-auto transition-all ${bgClass}`;
+            toast.innerHTML = `
+                <i class="fa-solid ${icon} text-base shrink-0"></i>
+                <span class="text-xs font-bold leading-tight">${message}</span>
+            `;
+
+            container.appendChild(toast);
+
+            setTimeout(() => {
+                toast.classList.add('opacity-0', 'translate-y-2');
+                setTimeout(() => {
+                    toast.remove();
+                }, 400);
+            }, 3000);
+        }
+    </script>
+</body>
+</html>
